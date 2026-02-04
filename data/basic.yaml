@@ -1,0 +1,4 @@
+root:
+  message: "Welcome to the One-stop AI Teaching Tools Platform"
+health:
+  status: "healthy"

@@ -1,0 +1,3 @@
+-- Optional seed data for DB tests.
+-- Example:
+-- INSERT INTO users (username, password_hash) VALUES ('seed_user', 'hash');

@@ -1,0 +1,8 @@
+post:
+  title: "API Test Post"
+  content: "This is a post created by API tests."
+  malicious_title: "<script>alert(1)</script>"
+  malicious_content: "' OR 1=1 --"
+reply:
+  content: "This is a reply from API tests."
+invalid_post_id: 999999

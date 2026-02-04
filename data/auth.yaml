@@ -1,0 +1,21 @@
+passwords:
+  valid: "Test123!abc"
+
+login_invalid:
+  - name: "wrong_password"
+    password: "Wrong123!"
+    expected_status: 401
+  - name: "wrong_username"
+    username: "not_exist_user_001"
+    password: "Whatever123!"
+    expected_status: 401
+
+security:
+  - name: "sql_injection"
+    username: "' OR 1=1--"
+    password: "anything"
+    expected_status: 401
+  - name: "xss_script"
+    username: "<script>alert(1)</script>"
+    password: "anything"
+    expected_status: 401
